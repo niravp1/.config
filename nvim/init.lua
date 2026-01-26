@@ -1,12 +1,14 @@
+
 vim.pack.add({
-	{ src = 'https://github.com/projekt0n/github-nvim-theme.git' },
-	{ src = 'https://github.com/mason-org/mason.nvim.git' },
-	{ src = 'https://github.com/nvim-lua/plenary.nvim.git' },
-	{ src = 'https://github.com/nvim-telescope/telescope.nvim.git' },
-	{ src = 'https://github.com/nvim-telescope/telescope-fzf-native.nvim.git' },
-	{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
+	{ src = "https://github.com/projekt0n/github-nvim-theme" },
+	{ src = "https://github.com/mason-org/mason.nvim" },
+	{ src = "https://github.com/nvim-lua/plenary.nvim" },
+	{ src = "https://github.com/nvim-telescope/telescope.nvim" },
+	{ src = "https://github.com/nvim-telescope/telescope-fzf-native.nvim" },
+	{ src = "https://github.com/nvim-treesitter/nvim-treesitter" },
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 	{ src = "https://github.com/nvim-telescope/telescope-ui-select.nvim" },
+	{ src = "https://github.com/saghen/blink.cmp", version = "v1.8.0"},
 
 })
 require("mason").setup()
@@ -18,8 +20,38 @@ require("plugins.treesitter")
 vim.lsp.enable({ "pyright", "lua_ls" })
 
 
-local lsp_group = vim.api.nvim_create_augroup("my.lsp", { clear = true })
+vim.pack.add({
+	{
+		src = "https://github.com/saghen/blink.cmp",
+		version = vim.version.range("^1"),
+	},
+})
 
+-- Lazy load on first insert mode entry (may not necessary)
+local group = vim.api.nvim_create_augroup("BlinkCmpLazyLoad", { clear = true })
+
+vim.api.nvim_create_autocmd("InsertEnter", {
+	pattern = "*",
+	group = group,
+	once = true,
+	callback = function()
+		require("blink.cmp").setup({
+			keymap = { preset = "default" },
+			appearance = {
+				nerd_font_variant = "mono",
+				use_nvim_cmp_as_default = true,
+			},
+			completion = {
+				documentation = { auto_show = true },
+			},
+			sources = {
+				default = { "lsp", "path", "snippets", "buffer" },
+			},
+			fuzzy = { implementation = "prefer_rust_with_warning" },
+		})
+	end,
+})
+local lsp_group = vim.api.nvim_create_augroup("my.lsp", { clear = true })
 vim.api.nvim_create_autocmd("LspAttach", {
   group = lsp_group,
   callback = function(args)
@@ -60,15 +92,5 @@ vim.api.nvim_create_autocmd("LspAttach", {
     end
   end,
 })
-vim.schedule(function()
-	vim.o.clipboard = 'unnamedplus'
-end)
 
-vim.api.nvim_create_autocmd('TextYankPost', {
-	desc = 'Highlight when yanking (copying) text',
-	group = vim.api.nvim_create_augroup('highlight-yank', { clear = true }),
-	callback = function()
-		vim.hl.on_yank()
-	end,
-})
 
