@@ -17,19 +17,16 @@ font pango:monospace 8
 
 # run scripts
 exec --no-startup-id ~/.config/i3/launch.sh
-
 include ~/.config/i3/workspaces.conf
-
+exec --no-startup-id xrdb -merge ~/.Xresources
 # screen lock
 bindsym $mod+p exec betterlockscreen -l 
 #screenshot
-bindsym Print exec --no-startup-id maim -s | xclip -selection clipboard -t image/png
+bindsym $mod+Shift+s exec --no-startup-id maim -s | xclip -selection clipboard -t image/png
 
 #notepad
 bindsym $mod+n exec gnome-text-editor
-# Font for window titles. Will also be used by the bar unless a different font
-# is used in the bar {} block below.
-
+bindsym $mod+equal exec --no-startup-id ~/.config/i3/shutdown.sh
 # This font is widely installed, provides lots of unicode glyphs, right-to-left
 # text rendering and scalability on retina/hidpi displays (thanks to pango).
 #font pango:DejaVu Sans Mono 8
@@ -70,12 +67,12 @@ bindsym $mod+Return exec --no-startup-id alacritty
 # kill focused window
 bindsym $mod+BackSpace kill
 
-# Start Rofi (modern application launcher)
 bindsym $mod+d exec --no-startup-id rofi -show drun
+for_window [class="pavucontrol"] floating enable,resize set 600 700, move position center
+for_window [class="Thunar"] floating enable,resize set 900 1000, move position center
 
-bindsym $mod+r exec thunar 
-# Optional alternative: i3-dmenu-desktop (shows only .desktop apps)
-# bindsym $mod+Shift+d exec --no-startup-id i3-dmenu-desktop
+bindsym $mod+e exec thunar 
+bindsym $mod+Shift+- exec pavucontrol 
 
 # change focus
 bindsym $mod+h focus left
@@ -113,7 +110,7 @@ bindsym $mod+f fullscreen toggle
 # change container layout (stacked, tabbed, toggle split)
 bindsym $mod+s layout stacking
 bindsym $mod+w layout tabbed
-bindsym $mod+e layout toggle split
+bindsym $mod+r layout toggle split
 
 # toggle tiling / floating
 bindsym $mod+Shift+space floating toggle
