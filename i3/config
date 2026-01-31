@@ -15,6 +15,8 @@ default_floating_border pixel 0
 set $mod Mod1
 font pango:monospace 8
 
+# Start notification manager
+exec --no-startup-id dunst &
 # run scripts
 exec --no-startup-id ~/.config/i3/launch.sh
 include ~/.config/i3/workspaces.conf
@@ -23,10 +25,9 @@ exec --no-startup-id xrdb -merge ~/.Xresources
 bindsym $mod+p exec betterlockscreen -l 
 #screenshot
 bindsym $mod+Shift+s exec --no-startup-id maim -s | xclip -selection clipboard -t image/png
-
+bindsym $mod+F12 exec systemctl poweroff
 #notepad
 bindsym $mod+n exec gnome-text-editor
-bindsym $mod+equal exec --no-startup-id ~/.config/i3/shutdown.sh
 # This font is widely installed, provides lots of unicode glyphs, right-to-left
 # text rendering and scalability on retina/hidpi displays (thanks to pango).
 #font pango:DejaVu Sans Mono 8

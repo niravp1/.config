@@ -1,20 +1,22 @@
 local telescope = require("telescope")
 telescope.setup({
-  extensions = {
-    fzf = {
-      fuzzy = true,
-      override_generic_sorter = true,
-      override_file_sorter = true,
-      case_mode = "smart_case",
+		--- TODO fix icons not appearing on blink / telescope
+		defaults = {
+		color_devicons = true},
+	extensions = {
+		fzf = {
+			fuzzy = false,
+			override_generic_sorter = true,
+			override_file_sorter = true,
+			case_mode = "smart_case",
+		},
+		["ui-select"] = {
+			require("telescope.themes").get_dropdown({}),
+		},
 	},
-   ["ui-select"] = {  
-      require("telescope.themes").get_dropdown({}),
-    },
-  },
 })
 -- must be installed
 telescope.load_extension('fzf')
--- TODO
 telescope.load_extension('ui-select')
 
 local builtin = require('telescope.builtin')

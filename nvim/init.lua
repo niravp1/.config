@@ -9,6 +9,8 @@ vim.pack.add({
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 	{ src = "https://github.com/nvim-telescope/telescope-ui-select.nvim" },
 	{ src = "https://github.com/saghen/blink.cmp", version = "v1.8.0"},
+	{ src = "https://github.com/nvim-tree/nvim-web-devicons"},
+	{ src = "https://github.com/nvim-mini/mini.nvim.git"},
 
 })
 require("mason").setup()
@@ -16,6 +18,7 @@ require("config.keymap")
 require("config.vim-settings")
 require("plugins.telescope")
 require("plugins.treesitter")
+require('mini.pairs').setup()
 
 vim.lsp.enable({ "pyright", "lua_ls" })
 
@@ -27,7 +30,6 @@ vim.pack.add({
 	},
 })
 
--- Lazy load on first insert mode entry (may not necessary)
 local group = vim.api.nvim_create_augroup("BlinkCmpLazyLoad", { clear = true })
 
 vim.api.nvim_create_autocmd("InsertEnter", {
