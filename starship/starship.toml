@@ -1,0 +1,21 @@
+format = """
+$python\
+$directory\
+$git_branch\
+$docker_context\
+$jobs\
+$aws\
+$character"""
+
+[git_branch]
+symbol = ''
+ignore_branches = ['master', 'main']
+
+[directory]
+style = 'cyan'
+
+[python]
+symbol = ""
+style = "bold green"
+format = "[$symbol$virtualenv]($style) "
+
