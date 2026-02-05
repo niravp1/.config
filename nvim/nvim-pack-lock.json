@@ -13,6 +13,10 @@
       "rev": "c106c9472154d6b2c74b74565616b877ae8ed31d",
       "src": "https://github.com/projekt0n/github-nvim-theme.git"
     },
+    "harpoon": {
+      "rev": "1bc17e3e42ea3c46b33c0bbad6a880792692a1b3",
+      "src": "https://github.com/ThePrimeagen/harpoon.git"
+    },
     "mason.nvim": {
       "rev": "44d1e90e1f66e077268191e3ee9d2ac97cc18e65",
       "src": "https://github.com/mason-org/mason.nvim.git"
@@ -52,6 +56,10 @@
     "telescope.nvim": {
       "rev": "0d8b6eaa0b5ae6bb3d9785f7a3ba4a4c6c1b1af2",
       "src": "https://github.com/nvim-telescope/telescope.nvim.git"
+    },
+    "undotree": {
+      "rev": "fc28931fbfba66ab75d9af23fe46ffbbb9de6e8c",
+      "src": "https://github.com/mbbill/undotree.git"
     }
   }
 }

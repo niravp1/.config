@@ -2,3 +2,9 @@
 normal.family = "Fira Code Nerd Font"
 normal.style = "Regular"
 size = 20.0
+
+[[keyboard.bindings]]
+key = "Back"
+mods = "Control"
+chars = "\u0017"
+
