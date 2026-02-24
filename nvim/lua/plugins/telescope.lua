@@ -1,8 +1,7 @@
 local telescope = require("telescope")
 telescope.setup({
-		--- TODO fix icons not appearing on blink / telescope
-		defaults = {
-		color_devicons = true},
+	defaults = {
+		color_devicons = true },
 	extensions = {
 		fzf = {
 			fuzzy = false,
@@ -20,6 +19,16 @@ telescope.load_extension('fzf')
 telescope.load_extension('ui-select')
 
 local builtin = require('telescope.builtin')
+vim.keymap.set("n", "<leader>ft", function()
+	builtin.find_files({
+		find_command = {
+			"rg",
+			"--files",
+			"--no-ignore",
+			"--glob", "*.txt",
+		},
+	})
+end, { desc = "Find .txt (include ignored)" })
 vim.keymap.set('n', '<leader>fd', builtin.find_files, { desc = 'Telescope find files' })
 vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
 vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })

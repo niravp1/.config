@@ -36,7 +36,7 @@ echo "$(date) - xset DPMS/blanking disabled" >> "$LOGFILE"
 sleep 2
 
 # ---- Default sink volume ----
-wpctl set-volume --limit 1.0 @DEFAULT_AUDIO_SINK@ 0.80
+wpctl set-volume --limit 1.0 @DEFAULT_AUDIO_SINK@ 0.60
 echo "$(date) - Default sink volume set to 80%" >> "$LOGFILE"
 
 # ---- Headphones sink ----

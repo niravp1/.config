@@ -1,4 +1,5 @@
 [Added Associations]
+image/jpeg=org.gnome.Shotwell-Viewer.desktop;
 
 [Default Applications]
 image/png=firefox.desktop

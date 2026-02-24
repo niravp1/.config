@@ -11,7 +11,7 @@ vim.pack.add({
 	{ src = "https://github.com/nvim-tree/nvim-web-devicons" },
 	{ src = "https://github.com/nvim-mini/mini.nvim.git" },
 	{ src = "https://github.com/stevearc/conform.nvim.git" },
-	--	{ src = "https://github.com/mbbill/undotree.git"},
+	{ src = "https://github.com/ThePrimeagen/harpoon.git", branch = "harpoon2" },
 
 })
 require("mason").setup()
@@ -19,6 +19,7 @@ require("config.keymap")
 require("config.vim-settings")
 require("plugins.telescope")
 require("plugins.treesitter")
+require("plugins.harpoon")
 require('mini.pairs').setup()
 require("conform").setup({
 	formatters_by_ft = {
@@ -27,20 +28,11 @@ require("conform").setup({
 		javascript = { "prettierd", "prettier", stop_after_first = true },
 	},
 	format_on_save = {
-		-- These options will be passed to conform.format()
 		timeout_ms = 500,
 		lsp_format = "fallback",
 	},
 })
 vim.lsp.enable({ "pyright", "lua_ls" })
-
-
-vim.pack.add({
-	{
-		src = "https://github.com/saghen/blink.cmp",
-		version = vim.version.range("^1"),
-	},
-})
 
 local group = vim.api.nvim_create_augroup("BlinkCmpLazyLoad", { clear = true })
 
@@ -101,16 +93,44 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		-- OPTIONAL: only set formatting key if client supports it
 	end,
 })
-vim.keymap.set('n', '<C-b>n', function()
-	-- Force save with confirmation
-	local result = vim.cmd('wa')
-	vim.notify('Files saved!', vim.log.levels.INFO)
-
-	-- Switch tmux window
-	os.execute('tmux next-window')
-	vim.notify('Tmux switched!', vim.log.levels.INFO)
-end, { noremap = true, silent = false, desc = "Save buffer before moving" })
-
+vim.api.nvim_create_autocmd({ "FocusLost", "BufLeave", "BufWinLeave", "InsertLeave" }, {
+	-- nested = true, -- for format on save
+	callback = function()
+		if vim.bo.filetype ~= "" and vim.bo.buftype == "" and vim.bo.modified then
+			vim.cmd "silent! w"
+		end
+	end,
+	desc = "Auto Save",
+})
 vim.keymap.set("n", "<leader>f", function()
 	require("conform").format({ async = true })
 end, { desc = "Format current buffer with Conform" })
+
+
+
+local function pack_clean()
+	local active_plugins = {}
+	local unused_plugins = {}
+
+	for _, plugin in ipairs(vim.pack.get()) do
+		active_plugins[plugin.spec.name] = plugin.active
+	end
+
+	for _, plugin in ipairs(vim.pack.get()) do
+		if not active_plugins[plugin.spec.name] then
+			table.insert(unused_plugins, plugin.spec.name)
+		end
+	end
+
+	if #unused_plugins == 0 then
+		print("No unused plugins.")
+		return
+	end
+
+	local choice = vim.fn.confirm("Remove unused plugins?", "&Yes\n&No", 2)
+	if choice == 1 then
+		vim.pack.del(unused_plugins)
+	end
+end
+vim.keymap.set("n", "<leader>pc", pack_clean)
+
