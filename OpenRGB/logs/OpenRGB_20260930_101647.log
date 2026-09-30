@@ -1,0 +1,202 @@
+    OpenRGB v1.0
+    Commit:  from 
+    Launched: 20260930_101647
+====================================================================================================
+
+[3         ][Info   ][NetworkClient] Connection attempt failed
+[57        ][Info   ][ProfileManager] Found file: s.json attempting to validate header
+[58        ][Info   ][ProfileManager] Renamed legacy profile /home/nirav/.config/OpenRGB/s.orp to /home/nirav/.config/OpenRGB/s.orp.bak
+[59        ][Info   ][DetectionManager] Removing stale detector "Asus ROG STRIX PG32UCDM" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "CSB/ICL01 Keyboard" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Clevo Keyboard" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Gamepower Ogre RGB 0C45:7672" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C1 Pro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C1 Pro 8K" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C1 Pro V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C2 Pro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C2 Pro 8K" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C2 Pro V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C3 Pro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron C3 Pro 8K" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K0 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K1 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K1 V6" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K10 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K10 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K10 V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K11 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K13 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K15 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K17 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K2 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K2 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K2 V3" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K3 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K3 V3" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K4 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K4 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K4 V3" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K5 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K5 V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K6 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K7 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K8 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K8 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K8 Pro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K8 V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron K9 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q0" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q0 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q0 Plus" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q1 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q1 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q1 V1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q1 V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q10" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q10 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q11" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q12" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q12 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q12 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q13 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q14 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q15 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q2 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q2 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q3" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q3 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q3 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q4" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q4 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q5" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q5 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q5 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q6" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q6 HE" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q6 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q60 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q65 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q7" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q8" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q8 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q9" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron Q9 Plus" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron S1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V1 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V10" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V10 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V2 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V3" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V3 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V4" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V4 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V5" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V5 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V6" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V6 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V6 V2" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V7" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V8" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Keychron V8 Max" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G Pro RGB Mechanical Gaming Keyboard" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G512" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G512 RGB" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G560 Lightsync Speaker" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G610 Orion" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G810 Orion Spectrum" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G910 Orion Spark" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech G910 Orion Spectrum" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G502 X Plus (wired)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G502 X Plus (wireless)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G515 LS TKL (wired)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G515 LS TKL (wireless)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G522 Lightspeed (dongle)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Logitech HID++ 2.0 G522 Lightspeed (wired)" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Nollie 16_OS2.1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Nollie 1_OS2.1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Nollie 32_OS2.1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Nollie 8_OS2.1" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3060 Ti Dual" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3070 Gamerock LHR" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3070 Ti GamingPro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3080 12GB GamingPro" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3080 Gamerock" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3080 Gamerock LHR" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Palit GeForce RTX 3080 Ti Gamerock" from settings
+[59        ][Info   ][DetectionManager] Removing stale detector "Prism 8_OS2.1" from settings
+[60        ][Info   ][DetectionManager] Removing stale detector "Red Square Keyrox TKL Classic" from settings
+[60        ][Info   ][DetectionManager] Saving detector settings
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]|               Start device detection               |
+[61        ][Info   ]------------------------------------------------------
+[66        ][Info   ]------------------------------------------------------
+[66        ][Info   ]|             Detecting I2C interfaces               |
+[66        ][Info   ]------------------------------------------------------
+[66        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 6 at 7:00.0 (/dev/i2c-3) Device 10DE:2484 Subsystem: 1458:404C
+[66        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 2 at 7:00.0 (/dev/i2c-1) Device 10DE:2484 Subsystem: 1458:404C
+[67        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 7 at 7:00.0 (/dev/i2c-4) Device 10DE:2484 Subsystem: 1458:404C
+[67        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 5 at 7:00.0 (/dev/i2c-2) Device 10DE:2484 Subsystem: 1458:404C
+[67        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 1 at 7:00.0 (/dev/i2c-0) Device 10DE:2484 Subsystem: 1458:404C
+[67        ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 8 at 7:00.0 (/dev/i2c-5) Device 10DE:2484 Subsystem: 1458:404C
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]|               Detecting I2C devices                |
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]|            Detecting I2C DRAM modules              |
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]------------------------------------------------------
+[67        ][Info   ]|               Detecting I2C PCI devices            |
+[67        ][Info   ]------------------------------------------------------
+[417       ][Info   ][DetectionManager] Registering RGB controller Gigabyte GeForce RTX 3070 Gaming OC
+[451       ][Info   ]------------------------------------------------------
+[451       ][Info   ]|               Detecting HID devices                |
+[451       ][Info   ]------------------------------------------------------
+[452       ][Info   ][DetectionManager] Registering RGB controller Keychron Gaming Keyboard 1
+[454       ][Info   ]------------------------------------------------------
+[454       ][Info   ]|            Detecting libusb HID devices            |
+[454       ][Info   ]------------------------------------------------------
+[483       ][Info   ]------------------------------------------------------
+[483       ][Info   ]|              Detecting other devices               |
+[483       ][Info   ]------------------------------------------------------
+[502       ][Info   ]------------------------------------------------------
+[502       ][Info   ]|                Detection completed                 |
+[502       ][Info   ]------------------------------------------------------
+[32362     ][Info   ]------------------------------------------------------
+[32362     ][Info   ]|               Start device detection               |
+[32362     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]|             Detecting I2C interfaces               |
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 6 at 7:00.0 (/dev/i2c-3) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 2 at 7:00.0 (/dev/i2c-1) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 7 at 7:00.0 (/dev/i2c-4) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 5 at 7:00.0 (/dev/i2c-2) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 1 at 7:00.0 (/dev/i2c-0) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ][DetectionManager] Registering I2C interface: NVIDIA i2c adapter 8 at 7:00.0 (/dev/i2c-5) Device 10DE:2484 Subsystem: 1458:404C
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]|               Detecting I2C devices                |
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]|            Detecting I2C DRAM modules              |
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]------------------------------------------------------
+[32367     ][Info   ]|               Detecting I2C PCI devices            |
+[32367     ][Info   ]------------------------------------------------------
+[32719     ][Info   ][DetectionManager] Registering RGB controller Gigabyte GeForce RTX 3070 Gaming OC
+[32748     ][Info   ]------------------------------------------------------
+[32748     ][Info   ]|               Detecting HID devices                |
+[32748     ][Info   ]------------------------------------------------------
+[32749     ][Info   ][DetectionManager] Registering RGB controller Keychron Gaming Keyboard 1
+[32751     ][Info   ]------------------------------------------------------
+[32751     ][Info   ]|            Detecting libusb HID devices            |
+[32751     ][Info   ]------------------------------------------------------
+[32773     ][Info   ]------------------------------------------------------
+[32773     ][Info   ]|              Detecting other devices               |
+[32773     ][Info   ]------------------------------------------------------
+[32781     ][Info   ]------------------------------------------------------
+[32781     ][Info   ]|                Detection completed                 |
+[32781     ][Info   ]------------------------------------------------------
+[60093     ][Info   ][DetectionManager] Cleaning up detected devices

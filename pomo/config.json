@@ -1,0 +1,10 @@
+{
+  "work_duration": "25m0s",
+  "short_break_duration": "5m0s",
+  "long_break_duration": "15m0s",
+  "long_break_interval": 4,
+  "daily_goal_pomodoros": 0,
+  "notify_desktop": true,
+  "notify_bell": true,
+  "theme": "tokyo-night"
+}

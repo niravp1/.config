@@ -14,6 +14,10 @@ default_border pixel 0
 default_floating_border pixel 0
 set $mod Mod1
 font pango:monospace 8
+# Define shared workspace names here so both files can use them.
+set $ws6 "6:Web"
+set $ws7 "7:Work"
+set $ws8 "8:Term"
 include ~/.config/i3/workspaces.conf
 
 exec --no-startup-id ~/.config/i3/launch.sh
@@ -29,7 +33,7 @@ bindsym $mod+Shift+Delete exec systemctl reboot
 # Start XDG autostart .desktop files using dex. See also
 # https://wiki.archlinux.org/index.php/XDG_Autostart
 exec --no-startup-id dex --autostart --environment i3
-
+ 
 
 # xss-lock grabs a logind suspend inhibit lock and will use i3lock to lock the
 # screen before suspend. Use loginctl lock-session to lock your screen.
@@ -84,7 +88,6 @@ bindsym $mod+r layout toggle split
 
 # toggle tiling / floating
 bindsym $mod+Shift+space floating toggle
-
 # change focus between tiling / floating windows
 bindsym $mod+space focus mode_toggle
 
@@ -93,7 +96,9 @@ bindsym $mod+a focus parent
 
 # focus the child container
 #bindsym $mod+d focus child
+assign [class="^haruna$"] workspace number 10
 
+bindsym $mod+minus exec --no-startup-id ~/.local/bin/drawing-session 
 # Define names for default workspaces for which we configure key bindings later on.
 # We use variables to avoid repeating the names in multiple places.
 set $ws1 "1"
@@ -101,9 +106,7 @@ set $ws2 "2"
 set $ws3 "3"
 set $ws4 "4"
 set $ws5 "5"
-set $ws6 "6"
-set $ws7 "7"
-set $ws8 "8"
+# $ws6, $ws7, and $ws8 are defined before the workspace include above.
 set $ws9 "9"
 set $ws10 "10"
 
@@ -137,4 +140,3 @@ bindsym $mod+Shift+c reload
 bindsym $mod+Shift+r restart
 # exit i3 (logs you out of your X session)
 bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'You pressed the exit shortcut. Do you really want to exit i3? This will end your X session.' -B 'Yes, exit i3' 'i3-msg exit'"
-

@@ -30,6 +30,13 @@ vim.keymap.set("n", "<leader>ft", function()
 	})
 end, { desc = "Find .txt (include ignored)" })
 vim.keymap.set('n', '<leader>fd', builtin.find_files, { desc = 'Telescope find files' })
+vim.keymap.set('n', '<leader>fa', function()
+	builtin.find_files({
+		cwd = vim.fn.expand('~'),
+		prompt_title = 'Find files across home',
+		find_command = { 'rg', '--files', '--hidden', '--no-ignore', '--glob', '!.git' },
+	})
+end, { desc = 'Find all home files (including hidden and ignored)' })
 vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
 vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
 vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })

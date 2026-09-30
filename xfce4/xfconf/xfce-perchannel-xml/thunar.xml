@@ -6,7 +6,8 @@
   <property name="last-window-width" type="int" value="900"/>
   <property name="last-window-height" type="int" value="1000"/>
   <property name="last-window-maximized" type="bool" value="false"/>
-  <property name="last-separator-position" type="int" value="184"/>
-  <property name="last-sort-column" type="string" value="THUNAR_COLUMN_DATE_MODIFIED"/>
+  <property name="last-separator-position" type="int" value="195"/>
+  <property name="last-sort-column" type="string" value="THUNAR_COLUMN_TYPE"/>
   <property name="last-sort-order" type="string" value="GTK_SORT_ASCENDING"/>
+  <property name="last-show-hidden" type="bool" value="false"/>
 </channel>

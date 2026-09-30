@@ -1,5 +1,14 @@
 [Added Associations]
 image/jpeg=org.gnome.Shotwell-Viewer.desktop;
+application/pdf=firefox.desktop;
+text/x-java=intellij-idea-community-edition.desktop;
+text/plain=org.gnome.TextEditor.desktop;
+application/vnd.microsoft.portable-executable=wine.desktop;
+application/x-bittorrent=freedownloadmanager.desktop;
+video/matroska=reinplayer.desktop;mpv.desktop;
+video/mp4=mpv.desktop;org.kde.haruna.desktop;
+inode/directory=org.kde.haruna.desktop;reinplayer.desktop;mpv.desktop;
+audio/x-mpegurl=mpv.desktop;
 
 [Default Applications]
 image/png=firefox.desktop
@@ -8,3 +17,10 @@ x-scheme-handler/http=firefox.desktop
 x-scheme-handler/https=firefox.desktop
 x-scheme-handler/about=firefox.desktop
 x-scheme-handler/unknown=firefox.desktop
+x-scheme-handler/fdm=freedownloadmanager_fdm_up.desktop
+x-scheme-handler/magnet=freedownloadmanager_magnet_up.desktop
+application/x-bittorrent=freedownloadmanager_torrent.desktop
+video/matroska=mpv.desktop
+video/mp4=org.kde.haruna.desktop
+audio/x-mpegurl=mpv.desktop
+x-scheme-handler/superproductivity=superproductivity.desktop

@@ -1,0 +1,79 @@
+    OpenRGB v0.9+ (1.0rc3)
+    Commit:  from 
+    Launched: 20260719_233044
+====================================================================================================
+
+53    |Info:    [ResourceManager] Saving detector settings
+55    |Info:    [ResourceManager] Initializing HID interfaces: Success
+55    |Info:    ------------------------------------------------------
+55    |Info:    |               Start device detection               |
+55    |Info:    ------------------------------------------------------
+58    |Info:    ------------------------------------------------------
+58    |Info:    |             Detecting I2C interfaces               |
+58    |Info:    ------------------------------------------------------
+58    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 6 at 7:00.0
+ (/dev/i2c-3) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 2 at 7:00.0
+ (/dev/i2c-1) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 7 at 7:00.0
+ (/dev/i2c-4) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 5 at 7:00.0
+ (/dev/i2c-2) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 1 at 7:00.0
+ (/dev/i2c-0) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    [ResourceManager] Registering I2C interface: NVIDIA i2c adapter 8 at 7:00.0
+ (/dev/i2c-5) Device 10DE:2484 Subsystem: 1458:404C
+59    |Info:    ------------------------------------------------------
+59    |Info:    |               Detecting I2C devices                |
+59    |Info:    ------------------------------------------------------
+59    |Info:    ------------------------------------------------------
+59    |Info:    |            Detecting I2C DIMM modules              |
+59    |Info:    ------------------------------------------------------
+59    |Info:    ------------------------------------------------------
+59    |Info:    |               Detecting I2C PCI devices            |
+59    |Info:    ------------------------------------------------------
+395   |Info:    [Gigabyte GeForce RTX 3070 Gaming OC] Registering RGB controller
+418   |Info:    ------------------------------------------------------
+418   |Info:    |               Detecting HID devices                |
+418   |Info:    ------------------------------------------------------
+419   |Info:    [Keychron Gaming Keyboard 1] Registering RGB controller
+419   |Info:    ------------------------------------------------------
+419   |Info:    |            Detecting libusb HID devices            |
+419   |Info:    ------------------------------------------------------
+448   |Info:    ------------------------------------------------------
+448   |Info:    |              Detecting other devices               |
+448   |Info:    ------------------------------------------------------
+463   |Info:    [ResourceManager] Calling Post-detection callbacks
+463   |Info:    ------------------------------------------------------
+463   |Info:    |                Detection completed                 |
+463   |Info:    ------------------------------------------------------
+25003 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+25003 |Info:    [ProfileManager] Valid v5 profile found for s
+27538 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+27538 |Info:    [ProfileManager] Valid v5 profile found for s
+40566 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+40566 |Info:    [ProfileManager] Valid v5 profile found for s
+42102 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+42102 |Info:    [ProfileManager] Valid v5 profile found for s
+42554 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+42554 |Info:    [ProfileManager] Valid v5 profile found for s
+69949 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+69949 |Info:    [ProfileManager] Valid v5 profile found for s
+82681 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+82681 |Info:    [ProfileManager] Valid v5 profile found for s
+83459 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+83459 |Info:    [ProfileManager] Valid v5 profile found for s
+83649 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+83649 |Info:    [ProfileManager] Valid v5 profile found for s
+83863 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+83863 |Info:    [ProfileManager] Valid v5 profile found for s
+84115 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+84115 |Info:    [ProfileManager] Valid v5 profile found for s
+84337 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+84337 |Info:    [ProfileManager] Valid v5 profile found for s
+84583 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+84583 |Info:    [ProfileManager] Valid v5 profile found for s
+84741 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+84741 |Info:    [ProfileManager] Valid v5 profile found for s
+97785 |Info:    [ProfileManager] Found file: s.orp attempting to validate header
+97785 |Info:    [ProfileManager] Valid v5 profile found for s

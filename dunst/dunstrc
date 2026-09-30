@@ -1,0 +1,4 @@
+[pomo-timer]
+    appname = "DefaultAppName"
+    summary = "Pomodoro Complete"
+    script = ~/.config/dunst/scripts/notification-sound.sh
