@@ -1,0 +1,17 @@
+[Unit]
+Description=Turn on the shutdown countdown's Kasa outlets
+After=network.target
+StartLimitIntervalSec=5min
+StartLimitBurst=5
+
+[Service]
+Type=oneshot
+User=nirav
+ExecStart=/usr/bin/python3 /home/nirav/Documents/Codex/2026-11-10/need-to-make-a-simple-script/outputs/shutdown-timer.py --restore-kasa
+TimeoutStartSec=25s
+Restart=on-failure
+RestartSec=5s
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

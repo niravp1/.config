@@ -1,0 +1,5 @@
+#!/bin/sh
+# Restore the countdown lights once the wired connection is active.
+if [ "$1" = "eno1" ] && [ "$2" = "up" ]; then
+    exec /usr/bin/systemctl --no-block start kasa-countdown-restore.service
+fi
