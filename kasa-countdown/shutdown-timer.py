@@ -21,7 +21,7 @@ DING_COUNT = 2  # Number of dings before shutdown.
 DING_LEAD_IN_SECONDS = 4  # Start the audio stream before the first ding.
 DING_GAP_SECONDS = 0.55  # Pause between dings.
 MONITOR_WAKE_SECONDS = 8  # Wake this many seconds before the dings.
-KASA_HOST = "192.168.1.29"  # Local IP address of the KP303. Leave blank to disable.
+KASA_HOST = "192.168.1.16"  # Local IP address of the KP303. Leave blank to disable.
 KASA_OUTLETS = (2, 3)  # Two physical plug numbers.
 KASA_LOGIN = Path.home() / ".config/kasa-countdown/login.json"
 KASA_PYTHON = Path(__file__).resolve().parents[1] / "work/kasa-venv/bin/python"
@@ -200,7 +200,22 @@ def main():
     parser.add_argument("--authorize-kasa", action="store_true", help="Save a verified Kasa login")
     parser.add_argument("--restore-kasa", action="store_true", help="Turn on the configured Kasa outlets")
     parser.add_argument("--poweroff-now", action="store_true", help="Turn off the outlets and power off without a countdown")
+    parser.add_argument("--lights-off", action="store_true", help="Turn off the lamp on outlet 3")
+    parser.add_argument("--toggle-lamp", action="store_true", help="Toggle the lamp on outlet 3")
     args = parser.parse_args()
+    if args.lights_off or args.toggle_lamp:
+        if KASA_HOST and not args.test:
+            lock_path = Path(os.environ["XDG_RUNTIME_DIR"]) / "kasa-lamp.lock"
+            with lock_path.open("a") as lock:
+                try:
+                    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                except BlockingIOError:
+                    return
+                run_kasa(
+                    json.loads(KASA_LOGIN.read_text()), (3,),
+                    power="toggle" if args.toggle_lamp else "off",
+                )
+        return
     if args.full_test:
         args.display_test = True
     if args.display_test:

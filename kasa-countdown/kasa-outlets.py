@@ -27,6 +27,10 @@ async def run(host, power, outlets):
                 print(f"Plug {number}: {plug.alias} ({'on' if plug.is_on else 'off'})")
             return
 
+        if power == "toggle":
+            if len(outlets) != 1:
+                raise ValueError("Toggle requires exactly one outlet")
+            power = "off" if strip.children[outlets[0] - 1].is_on else "on"
         desired_on = power == "on"
         outlets_to_switch = [
             number for number in outlets
@@ -58,12 +62,12 @@ async def run(host, power, outlets):
 if __name__ == "__main__":
     try:
         host, power, *numbers = sys.argv[1:]
-        if power not in ("on", "off"):
-            raise ValueError("Power must be on or off")
+        if power not in ("on", "off", "toggle"):
+            raise ValueError("Power must be on, off, or toggle")
         outlets = [int(number) for number in numbers]
-        if outlets and (len(set(outlets)) != 2 or len(outlets) != 2
+        if outlets and (len(set(outlets)) != len(outlets)
                         or any(number not in (1, 2, 3) for number in outlets)):
-            raise ValueError("Specify two different plug numbers from 1 to 3")
+            raise ValueError("Specify different plug numbers from 1 to 3")
         asyncio.run(run(host, power, outlets))
     except (KasaException, RuntimeError, ValueError, KeyError) as error:
         sys.exit(f"Kasa: {error}")
