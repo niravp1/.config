@@ -1,0 +1,6 @@
+[Unit]
+Description=Polybar desktop clock
+[Service]
+ExecStart=/usr/bin/polybar bottom
+Restart=on-failure
+RestartSec=2

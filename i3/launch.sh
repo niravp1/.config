@@ -20,8 +20,8 @@ picom --config "$HOME/.config/picom/picom.conf" &
 echo "$(date) - picom started" >> "$LOGFILE"
 
 # ---- Bar & Notifications ----
-polybar bottom &
-echo "$(date) - polybar started" >> "$LOGFILE"
+systemctl --user import-environment DISPLAY XAUTHORITY
+(systemctl --user restart adaptive-clock.service || systemctl --user restart polybar-clock.service || polybar bottom) &
 dunst &
 echo "$(date) - dunst started" >> "$LOGFILE"
 

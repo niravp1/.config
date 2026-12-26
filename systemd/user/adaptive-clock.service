@@ -1,0 +1,8 @@
+[Unit]
+Description=Adaptive X11 desktop clock
+Conflicts=polybar-clock.service
+[Service]
+ExecStartPre=/bin/sh %h/.config/i3/clock/build.sh
+ExecStart=%h/.local/bin/adaptive-clock
+Restart=on-failure
+RestartSec=2
